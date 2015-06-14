@@ -2,7 +2,7 @@
 ___________
 The command is composed of 5 bytes:
 
-`0xAA | trigger_mode & sampling frequency | trigger level | trigger delay high | trigger delay low`
+`0xAA | trigger_mode & sampling frequency | trigger level | trigger delay H| trigger delay L`
 
 where:
 
