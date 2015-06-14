@@ -1,4 +1,4 @@
-Fully digital oscilloscope based on the Arduino board that requires only 48 bytes of RAM to run increasing the number of samples that can be acquired. The scope uses the UART to transfer the acquired data to the PC at 1Mbaud/s. No external hardware is needed for the TRIGGER.
+Lightweight Arduino Scope is a fully digital oscilloscope based on the Arduino board that requires only 48 bytes of RAM to run increasing the number of samples that can be acquired. The scope uses the UART to transfer the acquired data to the PC at 1Mbaud/s. No external hardware is needed for the TRIGGER.
 
 Arduino Uno
 * 1 Channel
