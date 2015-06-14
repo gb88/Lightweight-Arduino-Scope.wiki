@@ -2,28 +2,36 @@
 ___________
 The command is composed of 5 bytes:
 
-`0xAA | trigger_mode & sampling frequency | trigger level | trigger delay H| trigger delay L`
+_| 0xAA |_
+
+_| trigger_mode & sampling frequency |_
+
+_| trigger level |_
+
+_| trigger delay H |_
+
+_| trigger delay L |_
 
 where:
 
-**0xAA:** is the hex code used to start the acquisition of the signal
+**0xAA:** is the HEX code used to start the acquisition of the signal
 
 **trigger mode & sampling frequency:** is the logical OR of the trigger mode and the sampling frequency selections.
 
-The following values of sampling frequency are availables:
+sampling frequency availables:
 
-76.9kHz: 0x01
+* 76.9kHz: 0x01
 
-38.4kHz: 0x02
+* 38.4kHz: 0x02
 
-19.2kHz: 0x03
+* 19.2kHz: 0x03
 
-9.6kHz : 0x04
+* 9.6kHz : 0x04
 
-for the trigger the possibilities are:
+trigger possibilities:
 
-0x00: trigger off, free running mode
+* trigger off, free running mode: 0x00
 
-0x90: trigger on on the rising edge
+* trigger on on the rising edge:  0x90
 
-0xA0: trigger on on the falling edge
+* trigger on on the falling edge: 0xA0
