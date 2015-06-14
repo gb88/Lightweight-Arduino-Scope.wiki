@@ -35,3 +35,13 @@ trigger possibilities:
 * trigger on on the rising edge:  0x90
 
 * trigger on on the falling edge: 0xA0
+
+**trigger level:** 0 - 0xFF corresponding to 0 - AVREF Volt
+
+**trigger delay H:** high byte of the integer value representing the number of samples that are saved before the trigger event
+
+**trigger delay L:** low byte of the integer value representing the number of samples that are saved before the trigger event
+
+The trigger delay can range from 0 to 2000 for Arduino Uno and from 0 to 8000 for Arduino Mega
+
+
