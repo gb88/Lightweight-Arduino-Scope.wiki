@@ -13,3 +13,5 @@ Arduino Mega 2560
 * Resolution 8 bit
 * 8000 samples at each time
 * Free Run mode or Trigger mode with the trigger level, trigger delay and trigger edge configurable by serial commands
+
+I would like to say thanks to the guys of [Officine Baco](http://www.officinebaco.it/) for the support in the testing phase.
