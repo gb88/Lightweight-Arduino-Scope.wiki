@@ -12,6 +12,8 @@ _\#define CH 	0x01_
 
 possibilities:
 
+Arduino Uno and Mega:
+
 A0: 0x00
 
 A1: 0x01
