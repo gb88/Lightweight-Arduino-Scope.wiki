@@ -42,6 +42,15 @@ trigger possibilities:
 
 **trigger delay L:** low byte of the integer value representing the number of samples that are saved before the trigger event
 
-The trigger delay can range from 0 to 2000 for Arduino Uno and from 0 to 8000 for Arduino Mega
+The trigger delay can range from 0 to 2000 for Arduino Uno and from 0 to 8000 for Arduino Mega.
+
+### Get Data Command
+___________
+The command is composed of 5 bytes:
+
+_| 0xEE |_
+
+### Command Example
+____
 
 
