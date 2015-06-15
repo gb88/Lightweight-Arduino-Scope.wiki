@@ -31,22 +31,37 @@ _**Arduino Uno:**_
 13us: 76.9kHz
 
 39us:   76.9kHz
+
 65us:   76.9kHz
+
 130us:  76.9kHz
+
 325us:  76.9kHz
+
 650us:  76.9kHz
+
 1,04ms: 76.9kHz
+
 1,43ms: 76.9kHz
+
 1,95ms: 76.9kHz
+
 2,6ms:  76.9kHz
+
 3,9ms:  38.4kHz
+
 4,16ms: 19.2kHz
 
 5,2ms:  38.4kHz
+
 5,72ms: 19.2kHz
+
 7,8ms:  19.2kHz
+
 10,4ms: 19.2kHz
+
 15,6ms: 9.6kHz
+
 20,8ms: 9.6kHz
 
 
