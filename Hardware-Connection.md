@@ -1,5 +1,5 @@
 The Lightweight Arduino Scope is a plug and play solution only two pin must be connected:
-* _**AVREF:**_ connect to 5V o 3.3V or custom voltage value
+* _**AVREF:**_ connect to 5V o 3.3V or custom voltage value, gives the voltage reference to the ADC of Arduino
 * **_A1:_** connect to the analog signal to acquire, by default this pin is used for the acquisition (remember that can accept 0 - 5V)
 
 **Reference of the Analog signal:**
