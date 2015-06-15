@@ -71,5 +71,35 @@ Each byte represent an 8 bit acquired samples.
 
 ### Command Example
 ____
+Free running mode at 76.9kHz
 
+_| 0xAA |_ 
+
+_| 0x01 |_
+ 
+_| 0x00 |_                    
+
+_| 0x00 |_
+
+_| 0x00 |_
+
+Answer:
+
+ _| 0xCC |_ ---> ..some ms.. ---> _| 0xCC |_ 
+
+Get Data:
+
+_| 0xEE |_
+
+Answer:
+
+_| samples 1 |_ 
+
+_| samples 2 |_
+
+...
+
+...
+
+_| samples 2000/8000 |_
 
