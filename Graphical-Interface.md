@@ -1,4 +1,4 @@
-An example of graphical interface has been written in python, using the folliwing library:
+An example of graphical interface has been written in Python, using the folliwing library:
 
 * os
 * wx
@@ -6,5 +6,17 @@ An example of graphical interface has been written in python, using the folliwin
 * matplotlib
 * numpy
 * pylab
+
+The interface implement the following functions:
+
+* Time settings
+* Amplitude settings
+* Trigger level
+* Trigger edge selection
+* Working mode: free run,  trigger, one shot
+* Trigger delay
+* Pause/Resume
+* Export in csv format
+* Export image (.png) of the current plot
 
 The easiest way to run it on windows is to install [Python (x,y)](https://code.google.com/p/pythonxy/) and [pySerial](http://pyserial.sourceforge.net/index.html# )
