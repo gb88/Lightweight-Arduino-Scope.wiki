@@ -59,6 +59,15 @@ The command is composed of 1 bytes:
 
 _| 0xEE |_
 
+and allows to read the acquired data.
+
+**_Expected answer:_**
+
+Arduino Uno: 2000 bytes
+
+Arduino Mega: 8000 bytes 
+
+Each byte is a 8 bit acquired samples.
 ### Command Example
 ____
 
