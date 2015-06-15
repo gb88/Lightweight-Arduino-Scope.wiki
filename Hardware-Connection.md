@@ -4,4 +4,5 @@ The Lightweight Arduino Scope is a plug and play solution only two pin must be c
 
 **Reference of the Analog signal:**
 
-The signal to acquire must have the same reference of the Arduino board, but not always you can put together the GND so BE CAREFULL TO AVOID SHORT CIRCUIT. The best solution is to build an analog front end based on Op Amp also to overcome the limitation of 0-5V at the input of A1. 
+The signal to acquire must have the same reference of the Arduino board, but almost always is not possible to put together the GND (BE CAREFULL TO AVOID SHORT CIRCUIT). The best solution is to build an analog front end based on Op Amp:
+ 
