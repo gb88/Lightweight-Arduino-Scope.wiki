@@ -67,7 +67,8 @@ Arduino Uno: 2000 bytes
 
 Arduino Mega: 8000 bytes 
 
-Each byte is a 8 bit acquired samples.
+Each byte represent an 8 bit acquired samples.
+
 ### Command Example
 ____
 
