@@ -16,7 +16,7 @@ where:
 
 **0xAA:** is the HEX code used to start the acquisition of the signal
 
-**trigger mode & sampling frequency:** is the logical OR of the trigger mode and the sampling frequency selections.
+**trigger mode & sampling frequency:** is the _bitwise OR_ of the trigger mode and the sampling frequency selections.
 
 sampling frequency availables:
 
