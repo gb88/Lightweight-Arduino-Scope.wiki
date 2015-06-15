@@ -32,9 +32,9 @@ trigger possibilities:
 
 * trigger off, free running mode: 0x00
 
-* trigger on on the rising edge:  0x90
+* trigger on with rising edge:  0x90
 
-* trigger on on the falling edge: 0xA0
+* trigger on with falling edge: 0xA0
 
 **trigger level:** 0 - 0xFF corresponding to 0 - AVREF Volt
 
