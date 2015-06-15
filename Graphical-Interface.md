@@ -19,4 +19,4 @@ The interface implement the following functions:
 * Export in csv format
 * Export image (.png) of the current plot
 
-The easiest way to run it on Windows is to install [Python (x,y)](https://code.google.com/p/pythonxy/) and [pySerial](http://pyserial.sourceforge.net/index.html# )
+The easiest way to run it on Windows is to install [Python (x,y)](https://code.google.com/p/pythonxy/) and [pySerial](http://pyserial.sourceforge.net/index.html# ).
