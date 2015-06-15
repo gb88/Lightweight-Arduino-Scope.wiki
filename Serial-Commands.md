@@ -103,3 +103,66 @@ _| samples 2 |_
 
 _| samples 2000/8000 |_
 
+Trigger on with rising edge at half level with sampling frequency 38.4kHz and delay 0 samples
+
+_| 0xAA |_ 
+
+_| 0x91 |_
+ 
+_| 0x7F |_                    
+
+_| 0x00 |_
+
+_| 0x00 |_
+
+Answer:
+
+ _| 0xCC |_ ---> ..some ms.. ---> _| 0xCC |_ 
+
+Get Data:
+
+_| 0xEE |_
+
+Answer:
+
+_| samples 1 |_ 
+
+_| samples 2 |_
+
+...
+
+...
+
+_| samples 2000/8000 |_
+
+Trigger on with falling edge at half level with sampling frequency 9.6kHz and delay 500 samples
+
+_| 0xAA |_ 
+
+_| 0x91 |_
+ 
+_| 0x7F |_                    
+
+_| 0x01 |_
+
+_| 0xF4 |_
+
+Answer:
+
+ _| 0xCC |_ ---> ..some ms.. ---> _| 0xCC |_ 
+
+Get Data:
+
+_| 0xEE |_
+
+Answer:
+
+_| samples 1 |_ 
+
+_| samples 2 |_
+
+...
+
+...
+
+_| samples 2000/8000 |_
