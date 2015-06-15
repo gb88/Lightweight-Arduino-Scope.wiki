@@ -1,4 +1,4 @@
-The firmware is writtend in C and heavily use the interrupt to manage the UART and the ADC.
+The firmware is written in C and heavily use the interrupt to manage the UART and the ADC.
 
 To run the code on Arduino just compile and load it.
 
