@@ -1,4 +1,4 @@
-###  Acquisition Command 
+##  Acquisition Command 
 ___________
 The command is composed of 5 bytes:
 
@@ -53,7 +53,7 @@ _| 0xCC |_
 After some time (dependent on the sampling frequency and on the trigger settings) another ACK byte is sent 
 when the acquisition is complete. 
 
-### Get Data Command
+## Get Data Command
 ___________
 The command is composed of 1 bytes:
 
@@ -69,9 +69,9 @@ Arduino Mega: 8000 bytes
 
 Each byte represent an 8 bit acquired samples.
 
-### Command Example
+## Command Example
 ____
-Free running mode at 76.9kHz
+**Free running mode at 76.9kHz**
 
 _| 0xAA |_ 
 
@@ -103,7 +103,8 @@ _| samples 2 |_
 
 _| samples 2000/8000 |_
 
-Trigger on with rising edge at half level with sampling frequency 38.4kHz and delay 0 samples
+___
+**Trigger on with rising edge and half level with sampling frequency 38.4kHz and 0 samples delay**
 
 _| 0xAA |_ 
 
@@ -135,7 +136,8 @@ _| samples 2 |_
 
 _| samples 2000/8000 |_
 
-Trigger on with falling edge at half level with sampling frequency 9.6kHz and delay 500 samples
+___
+**Trigger on with falling edge at half level with sampling frequency 9.6kHz and 500 samples delay**
 
 _| 0xAA |_ 
 
