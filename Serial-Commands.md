@@ -44,9 +44,13 @@ trigger possibilities:
 
 The trigger delay can range from 0 to 2000 for Arduino Uno and from 0 to 8000 for Arduino Mega.
 
+Expected answer:
+
+_| 0xCC |_
+
 ### Get Data Command
 ___________
-The command is composed of 5 bytes:
+The command is composed of 1 bytes:
 
 _| 0xEE |_
 
