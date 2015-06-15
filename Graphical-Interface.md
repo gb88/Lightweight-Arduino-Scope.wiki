@@ -102,3 +102,10 @@ _**Arduino Mega:**_
 
 20.8ms: 38.4kHz
 
+31.2ms: 19.2kHz
+41.6ms: 19.2kHz
+52ms:   9.6kHz
+62.4ms: 9.6kHz
+72.8ms: 9.6kHz
+83.2ms: 9.6kHz
+
