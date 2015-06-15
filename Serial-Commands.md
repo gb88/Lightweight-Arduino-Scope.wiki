@@ -1,3 +1,11 @@
+### Serial Settings
+___
+The default settings for the serial port are:
+* _**baud rate**_: 1000000
+* _**parity**_: None
+* _**stop bit**_: 1
+
+
 ##  Acquisition Command 
 ___________
 The command is composed of 5 bytes:
