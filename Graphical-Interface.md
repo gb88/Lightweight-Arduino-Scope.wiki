@@ -20,3 +20,5 @@ The interface implement the following functions:
 * Export image (.png) of the current plot
 
 The easiest way to run it on Windows is to install [Python (x,y)](https://code.google.com/p/pythonxy/) and [pySerial](http://pyserial.sourceforge.net/index.html# ).
+
+![interface](https://github.com/gb88/Lightweight-Arduino-Scope/blob/master/img/interface.png)
