@@ -3,7 +3,7 @@ The Lightweight Arduino Scope is a plug and play solution for the acquisition of
 * **_A1:_** connect to the analog signal to acquire, by default this pin is used for the acquisition (remember that can accept 0 - AVREF)
 
 ___
-### Custom analog front end can be connected on the A1 pin enabling you to adapt the analog interface to your application.
+### Custom analog front end can be connected on the A1 pin enabling the acquisition of different analog signal (positive and negative value ecc) and to increase the impendence of the analog input.
 ___
 **Reference of the Analog signal:**
 
