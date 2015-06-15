@@ -46,9 +46,13 @@ The trigger delay can range from 0 to 2000 for Arduino Uno and from 0 to 8000 fo
 
 **_Expected answer:_**
 
-The answer is the ACK byte:
+The standard answer at the Acquisition Command is the ACK byte:
 
 _| 0xCC |_
+
+After some time (dependent on the sampling frequency and on the trigger settings) another ACK byte is sent 
+
+when the acquisition is complete. 
 
 ### Get Data Command
 ___________
