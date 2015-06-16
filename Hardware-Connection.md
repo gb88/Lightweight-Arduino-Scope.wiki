@@ -7,5 +7,9 @@ ___
 ___
 **Reference of the Analog signal:**
 
-The signal to acquire must have the same reference of the Arduino board, but almost always is not possible to put together the GND of different circuit (BE CAREFULL TO AVOID SHORT CIRCUIT). The best solution is to build an analog front end based on Op Amp:
+The signal to acquire must have the same reference of the Arduino board, but almost always is not possible to put together the GND of different circuit (BE CAREFULL TO AVOID SHORT CIRCUIT). The best solution is to build an analog front end.
+
+###Analog Front End Example###
+___
+Here and example of analog front end based on Op Amp is presented, 
  
