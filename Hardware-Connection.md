@@ -11,5 +11,5 @@ The signal to acquire must have the same reference of the Arduino board, but alm
 
 ###Analog Front End Example###
 ___
-Here and example of analog front end based on Op Amp is presented, 
+Here you can find the KiCad project of an example of analog front end based on Op Amp that can accept signal in range 0-5V. 
  
