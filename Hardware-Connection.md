@@ -11,7 +11,7 @@ The signal to acquire must have the same reference of the Arduino board, but alm
 
 ###Analog Front End Example###
 ___
-[Here](https://github.com/gb88/Lightweight-Arduino-Scope/tree/master/Ligthweight_Arduino_Scope_Front_End) you can find the KiCad project of an example of analog front end based on Op Amp that can accept signal in range 0-5V. 
+[Here](https://github.com/gb88/Lightweight-Arduino-Scope/tree/master/Ligthweight_Arduino_Scope_Front_End) you can find the KiCad project of an example of analog front end based on Op Amp that can accept signal in range 0-5V. In the graphical interface puth k = 2 at line 19 in the .py file.
 
 ![front_end_example](https://github.com/gb88/Lightweight-Arduino-Scope/blob/master/img/front_end.png)
  
