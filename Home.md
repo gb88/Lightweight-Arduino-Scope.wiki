@@ -14,5 +14,4 @@ Arduino Mega 2560
 * 8000 samples at each acquisition cycle
 * Free Run mode or Trigger mode with the trigger level, trigger delay and trigger edge configurables
 
-I also would like to say thanks to the guys of [Officine Baco](http://www.officinebaco.it/) for the support in the testing phase.
 ![interface](https://github.com/gb88/Lightweight-Arduino-Scope/blob/master/img/interface.png)
